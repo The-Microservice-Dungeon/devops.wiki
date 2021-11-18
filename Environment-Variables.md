@@ -3,6 +3,15 @@ To ensure that all of the services work within the prodution environment, it is 
 ## Specification
 
 ```yml
-KAFKA_BOOTSTRAP_ADDRESS: localhost:29092
-TODO: WIP
+KAFKA_BOOTSTRAP_ADDRESS: address in the form of host:port_number | example: localhost:29092
+DB_HOST: hostname of your database
+DB_USER: username of your database
+DB_PASSWORD: password of your database ( this will be a secret in your repository )
+
+# Addresses of all the other services, can be empty in your local environment but should be used to connect to API endpoints
+GAME_SERVICE
+MAP_SERVICE
+ROBOT_SERVICE
+TRADING_SERVICE
+GAMELOG_SERVICE
 ```
