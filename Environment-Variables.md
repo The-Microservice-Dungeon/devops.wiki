@@ -9,9 +9,9 @@ DB_USER: username of your database
 DB_PASSWORD: password of your database ( this will be a secret in your repository )
 
 # Addresses of all the other services, can be empty in your local environment but should be used to connect to API endpoints
-GAME_SERVICE
-MAP_SERVICE
-ROBOT_SERVICE
-TRADING_SERVICE
-GAMELOG_SERVICE
+GAME_SERVICE: some address
+MAP_SERVICE: some address
+ROBOT_SERVICE: some address
+TRADING_SERVICE: some address
+GAMELOG_SERVICE: some address
 ```
