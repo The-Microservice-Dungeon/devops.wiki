@@ -4,6 +4,11 @@ This is a guide for you to implement a pipe on the basis of our examples. The go
 
 ## Java / Kotlin + Gradle
 
-After learning about all the docker best practices, like alpine based images, multi stage builds and much more, we decided to just use the Gradle plugin [Jib](https://github.com/GoogleContainerTools/jib). So you will have to add this to your Gradle build file, you can find instructions [here](https://github.com/GoogleContainerTools/jib/tree/master/jib-gradle-plugin#setup)
+What you need:
+* Package creation rights in your repository (write:packages)
+* [Jib](https://github.com/GoogleContainerTools/jib) a containerization plugin.
+* Our Workflow File
+
+After learning about all the docker best practices, like alpine based images, multi stage builds and much more, we decided to just use the Gradle plugin Jib. So you will have to add this to your Gradle build file, you can find instructions [here](https://github.com/GoogleContainerTools/jib/tree/master/jib-gradle-plugin#setup)
 
 WIP
