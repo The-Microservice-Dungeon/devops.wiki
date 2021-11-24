@@ -4,7 +4,8 @@ To ensure that all of the services work within the prodution environment, it is 
 
 ```yml
 KAFKA_BOOTSTRAP_ADDRESS: address in the form of host:port_number | example: localhost:29092
-DB_HOST: hostname of your database
+DB_HOST: hostname of your database WITH PORT
+DB_NAME: name of the database
 DB_USER: username of your database
 DB_PASSWORD: password of your database ( this will be a secret in your repository )
 
