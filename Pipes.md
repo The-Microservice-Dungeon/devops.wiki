@@ -25,9 +25,9 @@ This is also done using an action: `actions/setup-java@v2` which takes a couple 
 - `distribution` there are a couple of options, but it is recommended to use temurin as adoptopenjdk apparently lacks further support.
 - `cache` a very important and easy option to configure either maven or gradle caches. Maven works pretty flawless out of the box, gradle however, needs a bit more configuration and also doesnt work as well
 
-### (Semi-optional) Configure surefire plugin
+### (optional) Configure surefire maven plugin
 
-If you want to exclude tests from running, you have to configure surefire in your local environment first or use command line parameters. Lookup maven or gradle commands for that.
+If you want to exclude tests from running, you have to configure surefire in your local environment first or use command line parameters. Lookup maven commands for that.
 
 
 
