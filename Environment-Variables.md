@@ -9,10 +9,10 @@ DB_NAME: name of the database
 DB_USER: username of your database
 DB_PASSWORD: password of your database ( this will be a secret in your repository )
 
-# Addresses of all the other services, can be empty in your local environment
-GAME_SERVICE: some address
-MAP_SERVICE: some address
-ROBOT_SERVICE: some address
-TRADING_SERVICE: some address
-GAMELOG_SERVICE: some address
+# Addresses of all the other services, can be empty in your local environment and will be provided in production
+GAME_SERVICE: <container name>:<internal port>
+MAP_SERVICE: <container name>:<internal port>
+ROBOT_SERVICE: <container name>:<internal port>
+TRADING_SERVICE: <container name>:<internal port>
+GAMELOG_SERVICE: <container name>:<internal port>
 ```
